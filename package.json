@@ -3,7 +3,8 @@
   "version": "0.0.0",
   "description": "Track your issues",
   "scripts": {
-    "start-server": "pnpm --filter api dev",
+    "api": "pnpm --filter api dev",
+    "web": "pnpm --filter web dev",
     "lint": "biome lint --fix",
     "format": "biome format --fix"
   },
