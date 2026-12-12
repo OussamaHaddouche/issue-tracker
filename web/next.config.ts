@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: false,
   },
+  agentRules: false,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -14,6 +15,15 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  redirects() {
+    return [
+      {
+        source: "/",
+        destination: "/issues",
+        permanent: true,
+      },
+    ];
   },
 };
 
