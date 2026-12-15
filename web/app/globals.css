@@ -1,26 +1,94 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
 
 :root {
+  --radius: 8px;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1a1b1f;
+  /* A raised area set apart from the page background: sidebar, panels, toolbars. */
+  --surface: #f7f7f8;
+  --card: #ffffff;
+  --card-foreground: #1a1b1f;
+  --popover: #ffffff;
+  --popover-foreground: #1a1b1f;
+  --primary: #5b5fe8;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f6;
+  --secondary-foreground: #1a1b1f;
+  --muted: #edeef1;
+  --muted-foreground: #6b6f78;
+  --accent: #edeef1;
+  --accent-foreground: #0b0c0e;
+  --destructive: #c2412a;
+  --border: #e4e5e9;
+  --input: #d6d8dd;
+  --ring: #5b5fe8;
+
+  --high: #a3501a;
+  --medium: #2b63c0;
+}
+
+.dark {
+  --background: #0f1012;
+  --foreground: #e6e7ea;
+  --surface: #141518;
+  --card: #141518;
+  --card-foreground: #e6e7ea;
+  --popover: #17181b;
+  --popover-foreground: #e6e7ea;
+  --primary: #5b5fe8;
+  --primary-foreground: #ffffff;
+  --secondary: #17181b;
+  --secondary-foreground: #e6e7ea;
+  --muted: #22242a;
+  --muted-foreground: #9a9da5;
+  --accent: #22242a;
+  --accent-foreground: #ffffff;
+  --destructive: #e5735c;
+  --border: #24262b;
+  --input: #2a2d33;
+  --ring: #5b5fe8;
+  --high: #f5b27a;
+  --medium: #8db9ff;
 }
 
 @theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-high: var(--high);
+  --color-medium: var(--medium);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    @apply bg-background text-foreground font-sans text-sm;
+  }
 }
