@@ -1,5 +1,5 @@
-import IssueIdLabel from "./IssueIdLabel";
 import { Suspense } from "react";
+import IssueIdLabel from "./IssueIdLabel";
 
 export default async function Page(props: PageProps<"/issues/[issueId]">) {
   return (

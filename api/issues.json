@@ -1,14 +1,534 @@
 [
   {
-    "id": 1,
-    "title": "First",
-    "description": "One",
-    "createdAt": "2026-12-08T10:00:00.000Z"
+    "id": 146,
+    "title": "Login fails after password reset",
+    "description": "After resetting the password, the first login attempt returns a 401 even with the new password.",
+    "labels": [
+      "auth",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-12-14T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
   },
   {
-    "id": 2,
-    "title": "Second",
-    "description": "Two",
-    "createdAt": "2026-12-08T11:00:00.000Z"
+    "id": 145,
+    "title": "Export to CSV drops the last column",
+    "description": "The exported CSV is missing the 'Updated' column when more than 50 rows are selected.",
+    "labels": [
+      "bug",
+      "export"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-12-06T20:00:00.000Z",
+    "updatedAt": "2026-12-14T20:00:00.000Z"
+  },
+  {
+    "id": 144,
+    "title": "Add dark mode to the settings page",
+    "description": "The settings page ignores the theme toggle and always renders in light mode.",
+    "labels": [
+      "feature",
+      "ui"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-29T06:00:00.000Z",
+    "updatedAt": "2026-12-14T06:00:00.000Z"
+  },
+  {
+    "id": 143,
+    "title": "Search ignores accents in titles",
+    "description": "Searching for 'cafe' does not match issues titled 'café'.",
+    "labels": [
+      "search",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-12-12T01:00:00.000Z",
+    "updatedAt": "2026-12-14T01:00:00.000Z"
+  },
+  {
+    "id": 142,
+    "title": "Issue list is slow with many labels",
+    "description": "Rendering the list takes over 2 seconds when issues have more than 10 labels each.",
+    "labels": [
+      "performance"
+    ],
+    "priority": "High",
+    "createdAt": "2026-12-04T11:00:00.000Z",
+    "updatedAt": "2026-12-13T11:00:00.000Z"
+  },
+  {
+    "id": 141,
+    "title": "Invite emails land in spam",
+    "description": "Workspace invitation emails are flagged as spam by Gmail and Outlook.",
+    "labels": [
+      "email"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-26T21:00:00.000Z",
+    "updatedAt": "2026-12-12T21:00:00.000Z"
+  },
+  {
+    "id": 140,
+    "title": "Typo in the onboarding checklist",
+    "description": "Step 3 says 'Conect your repository'.",
+    "labels": [],
+    "priority": null,
+    "createdAt": "2026-12-09T16:00:00.000Z",
+    "updatedAt": "2026-12-12T16:00:00.000Z"
+  },
+  {
+    "id": 139,
+    "title": "Webhook retries never stop",
+    "description": "Failed webhook deliveries are retried indefinitely instead of stopping after 5 attempts.",
+    "labels": [
+      "integrations",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-12-02T02:00:00.000Z",
+    "updatedAt": "2026-12-12T02:00:00.000Z"
+  },
+  {
+    "id": 138,
+    "title": "Session expires while typing a comment",
+    "description": "Long comments are lost when the session times out before submitting.",
+    "labels": [
+      "auth",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-24T12:00:00.000Z",
+    "updatedAt": "2026-12-11T12:00:00.000Z"
+  },
+  {
+    "id": 137,
+    "title": "Allow sorting issues by priority",
+    "description": "Users want to sort the issue list by priority, highest first.",
+    "labels": [
+      "feature"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-12-07T07:00:00.000Z",
+    "updatedAt": "2026-12-11T07:00:00.000Z"
+  },
+  {
+    "id": 136,
+    "title": "Avatar upload rejects PNG files",
+    "description": "Uploading a PNG avatar shows 'Unsupported format'.",
+    "labels": [
+      "bug",
+      "ui"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-29T17:00:00.000Z",
+    "updatedAt": "2026-12-10T17:00:00.000Z"
+  },
+  {
+    "id": 135,
+    "title": "Keyboard shortcut to create an issue",
+    "description": "Pressing 'c' anywhere should open the new issue form.",
+    "labels": [
+      "feature",
+      "ui"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-22T03:00:00.000Z",
+    "updatedAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": 134,
+    "title": "Slack notifications are duplicated",
+    "description": "Every status change posts two messages to the linked Slack channel.",
+    "labels": [
+      "integrations",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-12-04T22:00:00.000Z",
+    "updatedAt": "2026-12-09T22:00:00.000Z"
+  },
+  {
+    "id": 133,
+    "title": "Dashboard charts flicker on resize",
+    "description": "Charts redraw several times while the window is being resized.",
+    "labels": [
+      "ui",
+      "performance"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-27T08:00:00.000Z",
+    "updatedAt": "2026-12-09T08:00:00.000Z"
+  },
+  {
+    "id": 132,
+    "title": "Two-factor codes are rejected on mobile",
+    "description": "TOTP codes entered from the iOS app are rejected as expired.",
+    "labels": [
+      "auth",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-19T18:00:00.000Z",
+    "updatedAt": "2026-12-08T18:00:00.000Z"
+  },
+  {
+    "id": 131,
+    "title": "Bulk edit labels",
+    "description": "Select several issues and add or remove a label at once.",
+    "labels": [
+      "feature"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-12-02T13:00:00.000Z",
+    "updatedAt": "2026-12-08T13:00:00.000Z"
+  },
+  {
+    "id": 130,
+    "title": "Markdown tables render without borders",
+    "description": "Tables in issue descriptions have no borders or padding.",
+    "labels": [
+      "ui",
+      "bug"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-24T23:00:00.000Z",
+    "updatedAt": "2026-12-07T23:00:00.000Z"
+  },
+  {
+    "id": 129,
+    "title": "Attachment previews time out",
+    "description": "PDF attachments over 10 MB never show a preview.",
+    "labels": [
+      "performance",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-17T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 128,
+    "title": "Rename 'Ask' to something clearer",
+    "description": "Several users did not understand what the Ask page does.",
+    "labels": [],
+    "priority": null,
+    "createdAt": "2026-11-30T04:00:00.000Z",
+    "updatedAt": "2026-12-07T04:00:00.000Z"
+  },
+  {
+    "id": 127,
+    "title": "GitHub sync skips closed pull requests",
+    "description": "Closed PRs are never linked back to their issue.",
+    "labels": [
+      "integrations",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-22T14:00:00.000Z",
+    "updatedAt": "2026-12-06T14:00:00.000Z"
+  },
+  {
+    "id": 126,
+    "title": "Weekly digest email has broken links",
+    "description": "Links in the digest point to the staging domain.",
+    "labels": [
+      "email",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-12-05T00:00:00.000Z",
+    "updatedAt": "2026-12-06T00:00:00.000Z"
+  },
+  {
+    "id": 125,
+    "title": "Add due dates to issues",
+    "description": "Allow setting an optional due date and show it in the list.",
+    "labels": [
+      "feature"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-27T19:00:00.000Z",
+    "updatedAt": "2026-12-05T19:00:00.000Z"
+  },
+  {
+    "id": 124,
+    "title": "Search results lose filters on back",
+    "description": "Pressing back from an issue resets the search filters.",
+    "labels": [
+      "search",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-20T05:00:00.000Z",
+    "updatedAt": "2026-12-05T05:00:00.000Z"
+  },
+  {
+    "id": 123,
+    "title": "API rate limit headers are missing",
+    "description": "Responses do not include X-RateLimit-Remaining.",
+    "labels": [
+      "api"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-12-02T15:00:00.000Z",
+    "updatedAt": "2026-12-04T15:00:00.000Z"
+  },
+  {
+    "id": 122,
+    "title": "Comment editor loses focus on mobile",
+    "description": "The keyboard closes after typing the first character on Android.",
+    "labels": [
+      "ui",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-25T10:00:00.000Z",
+    "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "id": 121,
+    "title": "Improve empty state copy",
+    "description": "The empty issue list just says 'Nothing here'.",
+    "labels": [
+      "ui"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-17T20:00:00.000Z",
+    "updatedAt": "2026-12-03T20:00:00.000Z"
+  },
+  {
+    "id": 120,
+    "title": "Password rules are not shown up front",
+    "description": "Users only learn the password rules after a failed attempt.",
+    "labels": [
+      "auth",
+      "ui"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-30T06:00:00.000Z",
+    "updatedAt": "2026-12-03T06:00:00.000Z"
+  },
+  {
+    "id": 119,
+    "title": "Database connection pool exhausted at peak",
+    "description": "The API returns 503 between 9 and 10 am on weekdays.",
+    "labels": [
+      "performance",
+      "api"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-23T01:00:00.000Z",
+    "updatedAt": "2026-12-03T01:00:00.000Z"
+  },
+  {
+    "id": 118,
+    "title": "Support emoji reactions on comments",
+    "description": "Let users react to comments instead of replying '+1'.",
+    "labels": [
+      "feature"
+    ],
+    "priority": null,
+    "createdAt": "2026-11-15T11:00:00.000Z",
+    "updatedAt": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "id": 117,
+    "title": "Time zone wrong on issue timestamps",
+    "description": "Timestamps are shown in UTC instead of the user's time zone.",
+    "labels": [
+      "bug",
+      "ui"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-27T21:00:00.000Z",
+    "updatedAt": "2026-12-01T21:00:00.000Z"
+  },
+  {
+    "id": 116,
+    "title": "Archive old issues automatically",
+    "description": "Issues closed for 90 days should be archived.",
+    "labels": [
+      "feature"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-20T16:00:00.000Z",
+    "updatedAt": "2026-12-01T16:00:00.000Z"
+  },
+  {
+    "id": 115,
+    "title": "Search is slow on large workspaces",
+    "description": "Queries take 4+ seconds on workspaces with 50k issues.",
+    "labels": [
+      "search",
+      "performance"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-13T02:00:00.000Z",
+    "updatedAt": "2026-12-01T02:00:00.000Z"
+  },
+  {
+    "id": 114,
+    "title": "Logout does not clear cached pages",
+    "description": "After logging out, pressing back shows the previous user's issues.",
+    "labels": [
+      "auth",
+      "bug"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-25T12:00:00.000Z",
+    "updatedAt": "2026-11-30T12:00:00.000Z"
+  },
+  {
+    "id": 113,
+    "title": "Jira import fails on custom fields",
+    "description": "Importing a Jira project with custom fields aborts halfway.",
+    "labels": [
+      "integrations",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-18T07:00:00.000Z",
+    "updatedAt": "2026-11-30T07:00:00.000Z"
+  },
+  {
+    "id": 112,
+    "title": "Mention autocomplete shows deactivated users",
+    "description": "Deactivated members still appear when typing @.",
+    "labels": [
+      "ui",
+      "bug"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-10T17:00:00.000Z",
+    "updatedAt": "2026-11-29T17:00:00.000Z"
+  },
+  {
+    "id": 111,
+    "title": "Add an audit log",
+    "description": "Admins need a log of who changed what and when.",
+    "labels": [
+      "feature",
+      "api"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-23T03:00:00.000Z",
+    "updatedAt": "2026-11-29T03:00:00.000Z"
+  },
+  {
+    "id": 110,
+    "title": "Copy issue link button",
+    "description": "A one-click button to copy the issue URL.",
+    "labels": [],
+    "priority": null,
+    "createdAt": "2026-11-15T22:00:00.000Z",
+    "updatedAt": "2026-11-28T22:00:00.000Z"
+  },
+  {
+    "id": 109,
+    "title": "CSV import mislabels priorities",
+    "description": "'P1' in the import file becomes Low instead of High.",
+    "labels": [
+      "export",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-08T08:00:00.000Z",
+    "updatedAt": "2026-11-28T08:00:00.000Z"
+  },
+  {
+    "id": 108,
+    "title": "Sidebar overlaps content on tablets",
+    "description": "At 768px the sidebar covers the first column of the list.",
+    "labels": [
+      "ui",
+      "bug"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-20T18:00:00.000Z",
+    "updatedAt": "2026-11-27T18:00:00.000Z"
+  },
+  {
+    "id": 107,
+    "title": "Reset password link expires too soon",
+    "description": "Links expire after 5 minutes; users ask for at least 30.",
+    "labels": [
+      "auth"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-13T13:00:00.000Z",
+    "updatedAt": "2026-11-27T13:00:00.000Z"
+  },
+  {
+    "id": 106,
+    "title": "Paginate the issues API",
+    "description": "GET /issues returns every issue at once.",
+    "labels": [
+      "api",
+      "performance"
+    ],
+    "priority": "Medium",
+    "createdAt": "2026-11-25T23:00:00.000Z",
+    "updatedAt": "2026-11-26T23:00:00.000Z"
+  },
+  {
+    "id": 105,
+    "title": "Notification settings do not save",
+    "description": "Toggling email notifications reverts after a refresh.",
+    "labels": [
+      "bug",
+      "email"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-18T09:00:00.000Z",
+    "updatedAt": "2026-11-26T09:00:00.000Z"
+  },
+  {
+    "id": 104,
+    "title": "Show who is viewing an issue",
+    "description": "Display avatars of people currently viewing the issue.",
+    "labels": [
+      "feature",
+      "ui"
+    ],
+    "priority": null,
+    "createdAt": "2026-11-11T04:00:00.000Z",
+    "updatedAt": "2026-11-26T04:00:00.000Z"
+  },
+  {
+    "id": 103,
+    "title": "Labels are case sensitive",
+    "description": "'Bug' and 'bug' are treated as two different labels.",
+    "labels": [
+      "bug"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-23T14:00:00.000Z",
+    "updatedAt": "2026-11-25T14:00:00.000Z"
+  },
+  {
+    "id": 102,
+    "title": "Crash when pasting a large image",
+    "description": "The tab freezes when pasting a 20 MB screenshot into a comment.",
+    "labels": [
+      "bug",
+      "performance"
+    ],
+    "priority": "High",
+    "createdAt": "2026-11-16T00:00:00.000Z",
+    "updatedAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": 101,
+    "title": "Document the webhooks payload",
+    "description": "There is no reference for the webhook JSON shape.",
+    "labels": [
+      "integrations",
+      "api"
+    ],
+    "priority": "Low",
+    "createdAt": "2026-11-08T19:00:00.000Z",
+    "updatedAt": "2026-11-24T19:00:00.000Z"
   }
 ]

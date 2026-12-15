@@ -6,9 +6,12 @@ type Issue = {
   id: number;
   title: string;
   description: string;
+  labels: string[];
+  priority: "High" | "Medium" | "Low" | null;
   createdAt: string;
+  updatedAt: string;
 };
-const issues: Issue[] = issuesJson;
+const issues = issuesJson as Issue[];
 
 const port = 3000;
 const hostname = "127.0.0.1";
@@ -67,13 +70,17 @@ server.on("request", (request, response) => {
             typeof issue.id === "number" &&
             typeof issue.title === "string" &&
             typeof issue.description === "string" &&
-            typeof issue.createdAt === "string",
+            Array.isArray(issue.labels) &&
+            issue.labels.every((l: unknown) => typeof l === "string") &&
+            ["High", "Medium", "Low", null].includes(issue.priority) &&
+            typeof issue.createdAt === "string" &&
+            typeof issue.updatedAt === "string",
         );
         if (!allValid) {
           response.statusCode = 400;
           response.setHeader("Content-Type", "text/plain");
           return response.end(
-            "Each issue must have id, title, description and createdAt",
+            "Each issue must have id, title, description, labels, priority, createdAt and updatedAt",
           );
         }
 

@@ -22,7 +22,6 @@ export function AppSidebar() {
       <SidebarMenu>
         {links.map(({ href, label }) => (
           <SidebarMenuItem key={href}>
-            {/* The pathname is request data: prerender the plain link, stream in the active state. */}
             <Suspense
               fallback={
                 <SidebarMenuButton render={<Link href={href} />}>
