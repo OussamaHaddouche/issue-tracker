@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: false,
+    agentUpgrade: false,
   },
   agentRules: false,
   cacheComponents: true,
