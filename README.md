@@ -10,6 +10,17 @@ The issues page lists every issue, most recently updated first, 20 per page. You
 
 The issue detail page only shows the issue ID so far. The "New issue", "Search" and "Ask" links don't have pages yet.
 
+## Roadmap
+
+- [x] Plain Node API with a JSON file, and the issues page
+- [ ] Postgres instead of the JSON file
+- [ ] AI triage: suggest labels and a priority for new issues
+- [ ] Search by meaning, with embeddings
+- [ ] "Ask" page: answers questions about the issues and links to its sources
+- [ ] Accounts and workspaces
+- [ ] First deploy, with CI
+- [ ] Caching, background jobs and monitoring
+
 ## Tech stack
 
 The web app uses Next.js 16, React 19, Tailwind CSS 4 and shadcn/ui (on Base UI). The API uses Node's built-in `http` module and runs with tsx. Both are written in TypeScript and live in one pnpm workspace, with Biome for linting and formatting.
