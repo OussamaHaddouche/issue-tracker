@@ -2,7 +2,7 @@
 
 A web app for tracking issues, built with Next.js and a small Node.js API.
 
-This is still early and will change, especially the API. For now it's a plain Node HTTP server that keeps its data in a JSON file.
+This is still early and will change, especially the API. For now it's a plain Node HTTP server that keeps its data in a JSON file. It will move to Postgres later.
 
 ## What works today
 
